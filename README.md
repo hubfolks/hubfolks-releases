@@ -1,7 +1,7 @@
 # HubFolks — app releases
 
 Installers for the HubFolks desktop app (macOS, Windows and Linux). The app updates itself once installed.
-Desktop releases are tagged `v<version>`. The Android app is distributed through Google Play (see below).
+Desktop releases are tagged `v<version>`. The mobile apps are distributed through Google Play (Android) and TestFlight (iPhone and iPad), see below.
 
 ## Download
 
@@ -12,6 +12,10 @@ Desktop releases are tagged `v<version>`. The Android app is distributed through
 - **Linux** (64-bit, experimental): `HubFolks-<version>-linux-x64.AppImage`
 
 **Android** (tablets and phones, Android 7.0 or later): through **Google Play**, currently as a closed beta. Ask the HubFolks team to add you as a beta tester.
+
+**iPhone and iPad**: through **TestFlight**, currently as a closed beta. Ask the HubFolks team to add you as a beta tester.
+
+To join a beta or for any information, write to **contact@hubfolks.com** ([email](mailto:contact@hubfolks.com)).
 
 ## First launch
 
@@ -44,6 +48,12 @@ The Windows build is not signed yet, so Windows shows a warning the first time.
 1. Once you are added as a beta tester, open the invitation link on the tablet or phone and accept to join the test.
 2. Install **HubFolks** from Google Play.
 3. Updates come through Google Play, like any other app.
+
+**iPhone and iPad**
+
+1. Install Apple's **TestFlight** app from the App Store.
+2. Once you are added as a beta tester, open the invitation (email or link) on the iPhone or iPad and accept it in TestFlight.
+3. Install **HubFolks** from TestFlight. New beta versions are offered in TestFlight.
 
 ## Sign in
 
