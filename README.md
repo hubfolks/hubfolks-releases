@@ -1,7 +1,7 @@
 # HubFolks — app releases
 
-Installers for the HubFolks apps: desktop (macOS, Windows and Linux) and Android. The apps update themselves once installed.
-Desktop and Android are released separately, with their own version numbers: desktop releases are tagged `v<version>`, Android releases `android-v<version>`.
+Installers for the HubFolks desktop app (macOS, Windows and Linux). The app updates itself once installed.
+Desktop releases are tagged `v<version>`. The Android app is distributed through Google Play (see below).
 
 ## Download
 
@@ -11,7 +11,7 @@ Desktop and Android are released separately, with their own version numbers: des
 - **Windows** (64-bit): `HubFolks-<version>-windows-x64.exe`
 - **Linux** (64-bit, experimental): `HubFolks-<version>-linux-x64.AppImage`
 
-**Android** (tablets and phones, Android 7.0 or later): **[HubFolks.apk](https://github.com/hubfolks/hubfolks-releases/releases/download/android-latest/HubFolks.apk)**, always the latest version.
+**Android** (tablets and phones, Android 7.0 or later): through **Google Play**, currently as a closed beta. Ask the HubFolks team to add you as a beta tester.
 
 ## First launch
 
@@ -40,9 +40,10 @@ The Windows build is not signed yet, so Windows shows a warning the first time.
 4. Updates install automatically, as on macOS and Windows.
 
 **Android**
-1. On the tablet or phone, download **[HubFolks.apk](https://github.com/hubfolks/hubfolks-releases/releases/download/android-latest/HubFolks.apk)**.
-2. Open it. If Android asks, allow your browser to **install unknown apps**, then tap **Install**.
-3. Updates: when a new version is available, HubFolks shows **Update available**. Tap **Download**, then open the downloaded file and tap **Update**.
+
+1. Once you are added as a beta tester, open the invitation link on the tablet or phone and accept to join the test.
+2. Install **HubFolks** from Google Play.
+3. Updates come through Google Play, like any other app.
 
 ## Sign in
 
